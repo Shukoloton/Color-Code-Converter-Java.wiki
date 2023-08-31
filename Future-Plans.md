@@ -5,7 +5,7 @@ Once the implementation is done, I will feel comfortable removing the nonfull ta
 ### Graphical User Interface (GUI)
 It perhaps isn't the best idea to rely on CMD as the sole UI for a **color** converter. I'll most likely create the GUI once HSL is implemented.
 
-###Support for HSV
+### Support for HSV
 HSV (hue, saturation, value) is a color profile similar to HSL but with value instead of lightness. The profiles are similar but a bit different.
 
 ### Graphical Color Selection
